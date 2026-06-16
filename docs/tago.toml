@@ -1,0 +1,10 @@
+title       = "lagou"
+baseURL     = "https://lagou-cli.tamnd.com/"
+description = "Lagou tech job search CLI"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/lagou-cli"
